@@ -1,0 +1,9 @@
+IGMR Música — site instalável (GitHub Pages)
+
+Suba TODOS estes arquivos na raiz do repositório (inclusive .nojekyll):
+index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png,
+icon-maskable-512.png, apple-touch-icon.png, favicon.png, .nojekyll
+
+Para atualizar: troque o index.html e mude a linha VERSAO no sw.js
+(ex.: 'igmr-2026-12-15'). Os celulares recebem a versão nova na
+próxima vez que abrirem o app com internet.
